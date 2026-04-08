@@ -19,6 +19,6 @@ captures
 node_modules/
 
 # Project exclude paths
-/composeApp/
-/gradle/
-/iosApp/
+#/composeApp/
+#/gradle/
+#/iosApp/
